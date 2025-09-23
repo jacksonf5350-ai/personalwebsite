@@ -1,0 +1,194 @@
+[
+  {
+    "type": "project",
+    "title": "Rehabilitation Apparatus for Peripheral Neuropathy of the Arm",
+    "org": null,
+    "location": null,
+    "start": "2025-01",
+    "end": null,
+    "displayRange": "Jan 2025 – Present",
+    "summary": [
+      "EMG-driven rehabilitation device for peripheral neuropathy patients",
+      "Closed-loop control system with adaptive assist/resist modes",
+      "Real-time signal processing and motor control integration"
+    ],
+    "tags": ["EMG", "Arduino", "MATLAB", "Rehabilitation", "Biomedical"],
+    "links": []
+  },
+  {
+    "type": "project",
+    "title": "Bioelectric Signal Processor for Motor Activity",
+    "org": null,
+    "location": null,
+    "start": "2024-10",
+    "end": null,
+    "displayRange": "Oct 2024 – Present",
+    "summary": [
+      "Advanced signal processing algorithms for EMG data",
+      "Real-time filtering and threshold detection",
+      "Integration with rehabilitation control systems"
+    ],
+    "tags": ["Signal Processing", "EMG", "MATLAB", "Python", "Real-time"],
+    "links": []
+  },
+  {
+    "type": "work",
+    "title": "Research Associate Intern",
+    "org": "Tolka AI",
+    "location": "Miami, FL",
+    "start": "2025-04",
+    "end": "2025-06",
+    "displayRange": "Apr 2025 – Jun 2025",
+    "summary": [
+      "AI research and development in biomedical applications",
+      "Machine learning model development for healthcare",
+      "Data analysis and algorithm optimization"
+    ],
+    "tags": ["AI", "Machine Learning", "Research", "Biomedical"],
+    "links": []
+  },
+  {
+    "type": "project",
+    "title": "3D Rendered Image of a Femoral Head",
+    "org": null,
+    "location": null,
+    "start": "2025-03",
+    "end": "2025-05",
+    "displayRange": "Mar 2025 – May 2025",
+    "summary": [
+      "3D modeling and rendering of anatomical structures",
+      "Biomedical visualization for research applications",
+      "High-fidelity anatomical representation"
+    ],
+    "tags": ["3D Modeling", "Biomedical", "Visualization", "Anatomy"],
+    "links": []
+  },
+  {
+    "type": "work",
+    "title": "Personal Trainer (Client Basis)",
+    "org": "Independent",
+    "location": null,
+    "start": "2024-08",
+    "end": null,
+    "displayRange": "Aug 2024 – Present",
+    "summary": [
+      "Personalized fitness training and rehabilitation programs",
+      "Client assessment and program development",
+      "Integration of biomedical knowledge with practical training"
+    ],
+    "tags": ["Fitness", "Rehabilitation", "Personal Training", "Biomedical"],
+    "links": []
+  },
+  {
+    "type": "work",
+    "title": "STEM Instructor (Full-Time)",
+    "org": "Lavner Education",
+    "location": null,
+    "start": "2024-06",
+    "end": "2024-07",
+    "displayRange": "Jun 2024 – Jul 2024",
+    "summary": [
+      "STEM education and curriculum development",
+      "Teaching science and technology concepts",
+      "Student engagement and learning optimization"
+    ],
+    "tags": ["Education", "STEM", "Teaching", "Curriculum"],
+    "links": []
+  },
+  {
+    "type": "project",
+    "title": "Orthopedic Biomaterials Research",
+    "org": null,
+    "location": null,
+    "start": "2024-09",
+    "end": "2024-10",
+    "displayRange": "Sep 2024 – Oct 2024",
+    "summary": [
+      "Research on orthopedic biomaterials and tissue engineering",
+      "Material characterization and biocompatibility testing",
+      "Development of novel biomaterial applications"
+    ],
+    "tags": ["Biomaterials", "Orthopedics", "Research", "Tissue Engineering"],
+    "links": []
+  },
+  {
+    "type": "work",
+    "title": "Intern",
+    "org": "Cordana Ecosystem",
+    "location": null,
+    "start": "2024-01",
+    "end": "2024-08",
+    "displayRange": "Jan 2024 – Aug 2024",
+    "summary": [
+      "Ecosystem research and environmental analysis",
+      "Data collection and analysis projects",
+      "Field research and laboratory work"
+    ],
+    "tags": ["Research", "Ecosystem", "Environmental", "Data Analysis"],
+    "links": []
+  },
+  {
+    "type": "project",
+    "title": "Device Development Research",
+    "org": null,
+    "location": null,
+    "start": "2023-09",
+    "end": "2024-05",
+    "displayRange": "Sep 2023 – May 2024",
+    "summary": [
+      "Medical device development and prototyping",
+      "Hardware design and testing",
+      "Integration of biomedical sensors and control systems"
+    ],
+    "tags": ["Device Development", "Prototyping", "Hardware", "Biomedical"],
+    "links": []
+  },
+  {
+    "type": "work",
+    "title": "First Mate",
+    "org": "No Holds Barred Yachting",
+    "location": null,
+    "start": "2023-03",
+    "end": "2024-01",
+    "displayRange": "Mar 2023 – Jan 2024",
+    "summary": [
+      "Maritime operations and vessel management",
+      "Navigation and safety protocols",
+      "Team leadership and coordination"
+    ],
+    "tags": ["Maritime", "Leadership", "Operations", "Safety"],
+    "links": []
+  },
+  {
+    "type": "education",
+    "title": "BS/MS BME (Tissues & Biomaterials)",
+    "org": "University of Miami",
+    "location": null,
+    "start": "2027-05",
+    "end": null,
+    "displayRange": "Expected: May 2027",
+    "summary": [
+      "Dual degree program in Biomedical Engineering",
+      "Specialization in Tissues & Biomaterials",
+      "Advanced coursework in biomedical applications"
+    ],
+    "tags": ["Biomedical Engineering", "Biomaterials", "Tissues", "Graduate Studies"],
+    "links": []
+  },
+  {
+    "type": "project",
+    "title": "Proposed Alzheimer's Medication",
+    "org": null,
+    "location": null,
+    "start": null,
+    "end": null,
+    "displayRange": "No dates specified",
+    "summary": [
+      "Research proposal for Alzheimer's treatment",
+      "Drug development and therapeutic approaches",
+      "Neuroscience and pharmaceutical research"
+    ],
+    "tags": ["Alzheimer's", "Pharmaceutical", "Neuroscience", "Research"],
+    "links": []
+  }
+]

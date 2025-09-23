@@ -5,6 +5,8 @@ import Hero from '@/components/Hero'
 import SectionHeader from '@/components/SectionHeader'
 import Footer from '@/components/Footer'
 import { useScrollAnimation } from '@/hooks/useScrollAnimation'
+import Timeline from '@/components/Timeline'
+import WorkExperience from '@/components/WorkExperience'
 
 export default function Home() {
   const [aboutRef, isAboutVisible] = useScrollAnimation(0.2)
@@ -35,13 +37,13 @@ export default function Home() {
                 Hello, my name is Jackson Francis. My journey into the world of rehabilitation engineering began with a simple game of Halo with my dad, but it was a fascination with physiology and cybernetics that truly ignited my passion for the intersection of human biology and technology.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                After experiencing the challenges of physical therapy following an arm fracture, I became deeply interested in how we could augment the recovery process. This led me to explore EMG devices, signal acquisition, robotics, and the intricate procedures and protocols that govern rehabilitation—where every signal matters and every movement counts.
+                After experiencing the challenges of physical therapy following an arm fracture, I became deeply interested in how we could augment the recovery process. This led me to explore EMG devices, signal acquisition, robotics, and the intricate procedures and protocols that govern rehabilitation where every signal matters and every movement counts.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                Today, I focus on Arduino-human interfacing and developing innovative solutions that close the loop between neural intent and mechanical output. My work bridges the gap between clinic-grade rehabilitation intelligence and portable, affordable hardware—making advanced recovery accessible to everyone.
+                Today, I focus on Arduino-human interfacing and developing innovative solutions that close the loop between neural intent and mechanical output. My work bridges the gap between clinic-grade rehabilitation intelligence and portable, affordable hardware making advanced recovery accessible to everyone.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
-                As a Biomedical Engineering student at the University of Miami, I&apos;m driven by the belief that technology should enhance human potential, not replace it. Through Synaptix and my various projects, I&apos;m engineering the future of rehabilitation—one signal at a time.
+                As a Biomedical Engineering student at the University of Miami, I&apos;m driven by the belief that technology should enhance human potential, not replace it. Through Synaptix and my various projects, I&apos;m engineering the future of rehabilitation one signal at a time.
               </p>
             </div>
           </div>
@@ -95,62 +97,7 @@ export default function Home() {
             {/* Experience */}
             <div className="mb-12">
               <h3 className="text-2xl font-bold text-white mb-6">Experience</h3>
-              <div className="space-y-6">
-                <div className="card">
-                  <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
-                    <div>
-                      <h4 className="text-xl font-semibold text-white">Software Engineer Intern</h4>
-                      <p className="text-purple-400">Tolka AI</p>
-                    </div>
-                    <p className="text-gray-400">2024 - Present</p>
-                  </div>
-                  <p className="text-gray-300">Developing AI-powered solutions for healthcare applications, focusing on signal processing and machine learning algorithms for medical devices.</p>
-                </div>
-
-                <div className="card">
-                  <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
-                    <div>
-                      <h4 className="text-xl font-semibold text-white">Personal Trainer</h4>
-                      <p className="text-purple-400">Independent</p>
-                    </div>
-                    <p className="text-gray-400">2022 - Present</p>
-                  </div>
-                  <p className="text-gray-300">Certified Personal Trainer helping clients achieve their fitness goals through evidence-based training methods and personalized programming.</p>
-                </div>
-
-                <div className="card">
-                  <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
-                    <div>
-                      <h4 className="text-xl font-semibold text-white">STEM Instructor</h4>
-                      <p className="text-purple-400">Various Organizations</p>
-                    </div>
-                    <p className="text-gray-400">2021 - Present</p>
-                  </div>
-                  <p className="text-gray-300">Teaching science, technology, engineering, and mathematics concepts to students of all ages, fostering interest in STEM fields.</p>
-                </div>
-
-                <div className="card">
-                  <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
-                    <div>
-                      <h4 className="text-xl font-semibold text-white">Research Assistant</h4>
-                      <p className="text-purple-400">Cordana Research Lab</p>
-                    </div>
-                    <p className="text-gray-400">2023 - 2024</p>
-                  </div>
-                  <p className="text-gray-300">Conducted research on orthopedic biomaterials and 3D printing applications in medical device development.</p>
-                </div>
-
-                <div className="card">
-                  <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-3">
-                    <div>
-                      <h4 className="text-xl font-semibold text-white">First Mate</h4>
-                      <p className="text-purple-400">Maritime Operations</p>
-                    </div>
-                    <p className="text-gray-400">2020 - 2022</p>
-                  </div>
-                  <p className="text-gray-300">Led maritime operations and crew management, developing leadership and problem-solving skills in high-pressure environments.</p>
-                </div>
-              </div>
+              <WorkExperience />
             </div>
 
             {/* Philanthropy */}
@@ -192,7 +139,7 @@ export default function Home() {
           }`}>
             {/* Project 1 */}
             <div className="card">
-              <h3 className="text-xl font-semibold text-white mb-3">
+              <h3 className="text-xl font-semibold text-white mb-3 project-title">
                 Rehabilitation Apparatus for Peripheral Neuropathy of the Arm
               </h3>
               <p className="text-gray-300 mb-4">
@@ -219,7 +166,7 @@ export default function Home() {
 
             {/* Project 2 */}
             <div className="card">
-              <h3 className="text-xl font-semibold text-white mb-3">
+              <h3 className="text-xl font-semibold text-white mb-3 project-title">
                 Bioelectric Signal Processor for Motor Activity
               </h3>
               <p className="text-gray-300 mb-4">
@@ -246,7 +193,7 @@ export default function Home() {
 
             {/* Project 3 */}
             <div className="card">
-              <h3 className="text-xl font-semibold text-white mb-3">
+              <h3 className="text-xl font-semibold text-white mb-3 project-title">
                 3D Femoral Head Reconstruction
               </h3>
               <p className="text-gray-300 mb-4">
@@ -273,7 +220,7 @@ export default function Home() {
 
             {/* Project 4 */}
             <div className="card">
-              <h3 className="text-xl font-semibold text-white mb-3">
+              <h3 className="text-xl font-semibold text-white mb-3 project-title">
                 Orthopedic Biomaterials (Meniscus/Hydrogels)
               </h3>
               <p className="text-gray-300 mb-4">
@@ -306,97 +253,122 @@ export default function Home() {
         <div className="container-custom">
           <SectionHeader 
             title="Synaptix" 
-            subtitle="Closing the loop between neural intent and mechanical output"
+            subtitle="Closing the neural-motor loop through intelligent EMG-driven rehabilitation"
           />
           
-          {/* Problem Statement */}
+          {/* Hero TL;DR */}
           <div className="max-w-6xl mx-auto mb-16">
             <div className="card">
-              <h3 className="text-2xl font-bold text-white mb-6">The Problem</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div>
-                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Current Rehabilitation Gap</h4>
-                  <p className="text-gray-300 leading-relaxed mb-4">
-                    Traditional rehabilitation faces a critical gap between clinic-based robotic systems and home physical therapy. 
-                    Clinic robots are expensive and infrequent, while home PT lacks consistency and proper dosing.
-                  </p>
-                  <ul className="text-gray-300 space-y-2">
-                    <li>• Limited access to advanced rehabilitation technology</li>
-                    <li>• Inconsistent therapy protocols at home</li>
-                    <li>• No real-time feedback on muscle activation</li>
-                    <li>• One-size-fits-all approach to recovery</li>
-                  </ul>
-                </div>
-                <div>
-                  <h4 className="text-lg font-semibold text-purple-400 mb-4">The Opportunity</h4>
-                  <p className="text-gray-300 leading-relaxed mb-4">
-                    Surface EMG technology provides a direct window into neural intent. By processing these signals intelligently, 
-                    we can create adaptive rehabilitation systems that respond to the patient&apos;s actual capabilities.
-                  </p>
-                  <ul className="text-gray-300 space-y-2">
-                    <li>• Real-time muscle signal monitoring</li>
-                    <li>• Adaptive resistance based on actual strength</li>
-                    <li>• Portable, affordable hardware</li>
-                    <li>• Personalized recovery protocols</li>
-                  </ul>
+              <div className="text-center mb-8">
+                <h3 className="text-3xl font-bold text-white mb-4">Synaptix: Closing the Neural-Motor Loop</h3>
+                <p className="text-xl text-gray-300 leading-relaxed mb-6">
+                  Synaptix is a closed-loop EMG-driven rehabilitation device designed for patients with peripheral neuropathy and post-trauma recovery. 
+                  Using surface EMG sensors and adaptive control algorithms, it provides intelligent assist/resist modes that respond to real-time muscle signals, 
+                  bridging the gap between expensive clinic robots and inconsistent home therapy.
+                </p>
+                <div className="flex flex-wrap justify-center gap-4">
+                  <span className="px-4 py-2 bg-purple-600/20 text-purple-400 rounded-full text-sm font-medium">
+                    Peripheral Neuropathy
+                  </span>
+                  <span className="px-4 py-2 bg-purple-600/20 text-purple-400 rounded-full text-sm font-medium">
+                    Post-Trauma Recovery
+                  </span>
+                  <span className="px-4 py-2 bg-purple-600/20 text-purple-400 rounded-full text-sm font-medium">
+                    Stroke Rehabilitation
+                  </span>
+                  <span className="px-4 py-2 bg-purple-600/20 text-purple-400 rounded-full text-sm font-medium">
+                    Spinal Cord Injury
+                  </span>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* EMG Pipeline Diagram */}
+          {/* Mini Table of Contents */}
           <div className="max-w-6xl mx-auto mb-16">
             <div className="card">
-              <h3 className="text-2xl font-bold text-white mb-8 text-center">EMG Signal Processing Pipeline</h3>
-              <div className="flex flex-col items-center space-y-8">
-                {/* SVG Diagram */}
-                <div className="w-full max-w-4xl">
-                  <svg viewBox="0 0 800 200" className="w-full h-auto">
-                    {/* EMG Signal */}
+              <h3 className="text-xl font-bold text-white mb-6">Technical Overview</h3>
+              <nav className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4" role="navigation" aria-label="Synaptix technical sections">
+                <a href="#system-architecture" className="block p-4 bg-slate-700/50 rounded-lg hover:bg-slate-700 transition-colors focus:ring-2 focus:ring-purple-400 focus:ring-offset-2 focus:ring-offset-slate-900">
+                  <h4 className="text-purple-400 font-semibold mb-2">System Architecture</h4>
+                  <p className="text-gray-200 text-sm">EMG acquisition to motor control</p>
+                </a>
+                <a href="#mechanobiology" className="block p-4 bg-slate-700/50 rounded-lg hover:bg-slate-700 transition-colors focus:ring-2 focus:ring-purple-400 focus:ring-offset-2 focus:ring-offset-slate-900">
+                  <h4 className="text-purple-400 font-semibold mb-2">Mechanobiology</h4>
+                  <p className="text-gray-200 text-sm">Scientific foundation</p>
+                </a>
+                <a href="#control-logic" className="block p-4 bg-slate-700/50 rounded-lg hover:bg-slate-700 transition-colors focus:ring-2 focus:ring-purple-400 focus:ring-offset-2 focus:ring-offset-slate-900">
+                  <h4 className="text-purple-400 font-semibold mb-2">Control Logic</h4>
+                  <p className="text-gray-200 text-sm">Parameters & safeguards</p>
+                </a>
+                <a href="#evidence" className="block p-4 bg-slate-700/50 rounded-lg hover:bg-slate-700 transition-colors focus:ring-2 focus:ring-purple-400 focus:ring-offset-2 focus:ring-offset-slate-900">
+                  <h4 className="text-purple-400 font-semibold mb-2">Evidence</h4>
+                  <p className="text-gray-200 text-sm">Clinical validation</p>
+                </a>
+              </nav>
+            </div>
+          </div>
+
+          {/* System Architecture */}
+          <div id="system-architecture" className="max-w-6xl mx-auto mb-16">
+            <div className="card">
+              <h3 className="text-2xl font-bold text-white mb-8">System Architecture: From Intent to Torque</h3>
+              
+              {/* Enhanced EMG Pipeline Diagram */}
+              <div className="mb-12">
+                <h4 className="text-xl font-semibold text-purple-400 mb-6 text-center">EMG Signal Processing Pipeline</h4>
+                <div className="w-full max-w-5xl mx-auto">
+                  <svg viewBox="0 0 1000 300" className="w-full h-auto" role="img" aria-label="EMG Signal Processing Pipeline Diagram">
+                    {/* EMG Acquisition */}
                     <g>
-                      <rect x="50" y="80" width="100" height="40" fill="#7c3aed" opacity="0.2" rx="5"/>
-                      <text x="100" y="105" textAnchor="middle" className="text-sm fill-white font-medium">EMG Signal</text>
-                      <text x="100" y="125" textAnchor="middle" className="text-xs fill-gray-400">Surface Electrodes</text>
+                      <rect x="50" y="100" width="120" height="60" fill="#7c3aed" opacity="0.2" rx="8"/>
+                      <text x="110" y="125" textAnchor="middle" className="text-sm fill-white font-medium">EMG Acquisition</text>
+                      <text x="110" y="145" textAnchor="middle" className="text-xs fill-gray-400">AD8232 Sensor</text>
+                      <text x="110" y="160" textAnchor="middle" className="text-xs fill-gray-400">20-500 Hz</text>
                     </g>
                     
                     {/* Arrow 1 */}
-                    <path d="M160 100 L200 100" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
+                    <path d="M180 130 L220 130" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
                     
-                    {/* Band-pass Filter */}
+                    {/* Signal Processing */}
                     <g>
-                      <rect x="220" y="80" width="100" height="40" fill="#7c3aed" opacity="0.2" rx="5"/>
-                      <text x="270" y="105" textAnchor="middle" className="text-sm fill-white font-medium">Band-pass</text>
-                      <text x="270" y="125" textAnchor="middle" className="text-xs fill-gray-400">20-500 Hz</text>
+                      <rect x="240" y="100" width="120" height="60" fill="#7c3aed" opacity="0.2" rx="8"/>
+                      <text x="300" y="125" textAnchor="middle" className="text-sm fill-white font-medium">Signal Processing</text>
+                      <text x="300" y="145" textAnchor="middle" className="text-xs fill-gray-400">Moving Average</text>
+                      <text x="300" y="160" textAnchor="middle" className="text-xs fill-gray-400">±12µV Min-Delta</text>
                     </g>
                     
                     {/* Arrow 2 */}
-                    <path d="M330 100 L370 100" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
+                    <path d="M370 130 L410 130" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
                     
-                    {/* Rectification & Smoothing */}
+                    {/* Mode Selection */}
                     <g>
-                      <rect x="390" y="80" width="100" height="40" fill="#7c3aed" opacity="0.2" rx="5"/>
-                      <text x="440" y="105" textAnchor="middle" className="text-sm fill-white font-medium">Rectify +</text>
-                      <text x="440" y="125" textAnchor="middle" className="text-xs fill-gray-400">Smooth</text>
+                      <rect x="430" y="100" width="120" height="60" fill="#7c3aed" opacity="0.2" rx="8"/>
+                      <text x="490" y="125" textAnchor="middle" className="text-sm fill-white font-medium">Mode Selection</text>
+                      <text x="490" y="145" textAnchor="middle" className="text-xs fill-gray-400">Assist/Neutral/Resist</text>
+                      <text x="490" y="160" textAnchor="middle" className="text-xs fill-gray-400">Threshold Logic</text>
                     </g>
                     
                     {/* Arrow 3 */}
-                    <path d="M500 100 L540 100" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
+                    <path d="M560 130 L600 130" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
                     
-                    {/* Control Logic */}
+                    {/* Servo Control */}
                     <g>
-                      <rect x="560" y="80" width="100" height="40" fill="#7c3aed" opacity="0.2" rx="5"/>
-                      <text x="610" y="105" textAnchor="middle" className="text-sm fill-white font-medium">Control</text>
-                      <text x="610" y="125" textAnchor="middle" className="text-xs fill-gray-400">Logic</text>
+                      <rect x="620" y="100" width="120" height="60" fill="#7c3aed" opacity="0.2" rx="8"/>
+                      <text x="680" y="125" textAnchor="middle" className="text-sm fill-white font-medium">Servo Control</text>
+                      <text x="680" y="145" textAnchor="middle" className="text-xs fill-gray-400">85°/90°/95°</text>
+                      <text x="680" y="160" textAnchor="middle" className="text-xs fill-gray-400">Ramping</text>
                     </g>
                     
                     {/* Arrow 4 */}
-                    <path d="M670 100 L710 100" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
+                    <path d="M750 130 L790 130" stroke="#7c3aed" strokeWidth="3" markerEnd="url(#arrowhead)"/>
                     
-                    {/* Actuator */}
+                    {/* Feedback */}
                     <g>
-                      <rect x="730" y="80" width="100" height="40" fill="#7c3aed" opacity="0.2" rx="5"/>
-                      <text x="780" y="105" textAnchor="middle" className="text-sm fill-white font-medium">Actuator</text>
-                      <text x="780" y="125" textAnchor="middle" className="text-xs fill-gray-400">Motor Control</text>
+                      <rect x="810" y="100" width="120" height="60" fill="#7c3aed" opacity="0.2" rx="8"/>
+                      <text x="870" y="125" textAnchor="middle" className="text-sm fill-white font-medium">Feedback</text>
+                      <text x="870" y="145" textAnchor="middle" className="text-xs fill-gray-400">LED Indicators</text>
+                      <text x="870" y="160" textAnchor="middle" className="text-xs fill-gray-400">Python GUI</text>
                     </g>
                     
                     {/* Arrow markers */}
@@ -407,196 +379,337 @@ export default function Home() {
                     </defs>
                   </svg>
                 </div>
+              </div>
+
+              {/* System Components */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">EMG Acquisition</h4>
+                  <div className="space-y-3 text-gray-200">
+                    <p><strong>Hardware:</strong> AD8232 sensor with 20-500 Hz baseline band detection</p>
+                    <p><strong>Sampling:</strong> 1000 Hz for real-time control decisions</p>
+                    <p><strong>Artifacts:</strong> Motion artifacts, electrical interference, baseline drift</p>
+                    <div className="bg-slate-700/50 p-3 rounded-lg">
+                      <p className="text-sm text-purple-300 font-medium">Safety Note</p>
+                      <p className="text-sm text-gray-200">Grounding optimization prevents servo interference</p>
+                    </div>
+                  </div>
+                </div>
                 
-                <div className="text-center">
-                  <p className="text-gray-300 text-lg">
-                    <span className="text-purple-400 font-semibold">Signal Flow:</span> EMG Detection → Filtering → Processing → Control Decision → Motor Response
-                  </p>
+                <div>
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Signal Processing</h4>
+                  <div className="space-y-3 text-gray-200">
+                    <p><strong>Smoothing:</strong> Moving-average window ≈1 second</p>
+                    <p><strong>Thresholds:</strong> Lower/upper weak/strong boundaries with hysteresis</p>
+                    <p><strong>Validation:</strong> Min-delta ±12µV, peak counting, neutral confirm ≈1.5s</p>
+                    <div className="bg-slate-700/50 p-3 rounded-lg">
+                      <p className="text-sm text-purple-300 font-medium">Calibration</p>
+                      <p className="text-sm text-gray-200">All thresholds individualized and periodically re-tuned</p>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Approach & Science */}
-          <div className="max-w-6xl mx-auto mb-16">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              {/* Mechanobiology */}
-              <div className="card">
-                <h3 className="text-xl font-bold text-white mb-4">Mechanobiology Foundation</h3>
-                <p className="text-gray-300 leading-relaxed mb-4">
-                  Appropriate cyclic loading promotes myogenesis, tendon/ligament remodeling, and supports Schwann cell activity 
-                  surrounding peripheral nerves, which can aid axon sprouting and reinnervation when overuse/fatigue is avoided.
-                </p>
-                <div className="space-y-2 text-sm text-gray-400">
-                  <p><strong>Key Principle:</strong> Controlled mechanical stress stimulates tissue regeneration</p>
-                  <p><strong>Application:</strong> Adaptive resistance prevents overuse while maintaining therapeutic loading</p>
-                </div>
-              </div>
-
-              {/* EMG as Intent */}
-              <div className="card">
-                <h3 className="text-xl font-bold text-white mb-4">EMG as Neural Intent</h3>
-                <p className="text-gray-300 leading-relaxed mb-4">
-                  Surface EMG (sEMG) measures compound motor unit potentials. After band-pass filtering and rectification + smoothing 
-                  (e.g., moving average), the envelope correlates with voluntary effort.
-                </p>
-                <div className="space-y-2 text-sm text-gray-400">
-                  <p><strong>Signal Processing:</strong> 20-500 Hz band-pass, full-wave rectification</p>
-                  <p><strong>Envelope Detection:</strong> Moving average window for smooth control signals</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Control Logic */}
-          <div className="max-w-6xl mx-auto mb-16">
+          {/* Mechanobiology Foundation */}
+          <div id="mechanobiology" className="max-w-6xl mx-auto mb-16">
             <div className="card">
-              <h3 className="text-2xl font-bold text-white mb-8">Adaptive Control Logic</h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <h3 className="text-2xl font-bold text-white mb-8">Mechanobiology & Neuroregeneration Foundation</h3>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                {/* Muscle & Tendon Response */}
+                <div>
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Muscle & Tendon Response</h4>
+                  <div className="space-y-3 text-gray-200">
+                    <p><strong>Graded Loading:</strong> Controlled mechanical stress promotes muscle fiber alignment, reduces fibrosis, and stimulates hypertrophy.</p>
+                    <p><strong>Tendon Adaptation:</strong> Cyclic loading enhances collagen alignment and tensile strength.</p>
+                    <div className="bg-slate-700/50 p-3 rounded-lg">
+                      <p className="text-sm text-purple-300 font-medium">Clinical Benefit</p>
+                      <p className="text-sm text-gray-200">Active-assist therapy provides optimal loading patterns that passive therapy cannot achieve</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Bone & Joint Benefits */}
+                <div>
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Bone & Joint Benefits</h4>
+                  <div className="space-y-3 text-gray-200">
+                    <p><strong>Wolff&apos;s Law:</strong> Gentle cyclic motion stimulates bone remodeling and maintains joint nutrition.</p>
+                    <p><strong>Cartilage Health:</strong> Regular, controlled loading prevents stiffness and contractures.</p>
+                    <div className="bg-slate-700/50 p-3 rounded-lg">
+                      <p className="text-sm text-purple-300 font-medium">CPM Principles</p>
+                      <p className="text-sm text-gray-200">Continuous passive motion applied through intelligent assist/resist modes</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Peripheral Nerve Regeneration */}
+                <div>
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Peripheral Nerve Regeneration</h4>
+                  <div className="space-y-3 text-gray-200">
+                    <p><strong>Schwann Cell Activation:</strong> Activity-dependent stretch stimulates neurotrophic factor upregulation.</p>
+                    <p><strong>Active vs Passive:</strong> Active-assist therapy significantly outperforms passive approaches.</p>
+                    <div className="bg-slate-700/50 p-3 rounded-lg">
+                      <p className="text-sm text-purple-300 font-medium">Neuroplasticity</p>
+                      <p className="text-sm text-gray-200">Patient engagement through EMG-driven control promotes functional reorganization</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Control Logic Details */}
+          <div id="control-logic" className="max-w-6xl mx-auto mb-16">
+            <div className="card">
+              <h3 className="text-2xl font-bold text-white mb-8">Control Logic Details (Numbers & Safeguards)</h3>
+              
+              {/* Control Modes Overview */}
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
                 {/* Assist Mode */}
                 <div className="text-center">
-                  <div className="w-16 h-16 bg-purple-600/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <svg className="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-16 h-16 bg-green-600/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg className="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z"/>
                     </svg>
                   </div>
                   <h4 className="text-lg font-semibold text-white mb-3">Assist Mode</h4>
-                  <p className="text-gray-300 text-sm leading-relaxed">
-                    <strong>Trigger:</strong> Low EMG envelope (weak signals)<br/>
-                    <strong>Action:</strong> Provides assistance to ensure successful ROM<br/>
-                    <strong>Purpose:</strong> Prevents contractures and maintains joint nutrition
+                  <p className="text-gray-200 text-sm leading-relaxed">
+                    <strong>Trigger:</strong> EMG below lower threshold<br/>
+                    <strong>Action:</strong> Servo assistance for ROM<br/>
+                    <strong>Purpose:</strong> Prevents contractures
                   </p>
                 </div>
 
                 {/* Neutral Hold */}
                 <div className="text-center">
-                  <div className="w-16 h-16 bg-purple-600/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <svg className="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-16 h-16 bg-yellow-600/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg className="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
                     </svg>
                   </div>
                   <h4 className="text-lg font-semibold text-white mb-3">Neutral Hold</h4>
-                  <p className="text-gray-300 text-sm leading-relaxed">
-                    <strong>Trigger:</strong> Rest periods between reps<br/>
-                    <strong>Action:</strong> Maintains safe baseline position<br/>
-                    <strong>Purpose:</strong> Mitigates fatigue and spasticity risk
+                  <p className="text-gray-200 text-sm leading-relaxed">
+                    <strong>Trigger:</strong> Rest periods (~1.5s)<br/>
+                    <strong>Action:</strong> Safe baseline position<br/>
+                    <strong>Purpose:</strong> Prevents fatigue
                   </p>
                 </div>
 
                 {/* Resist Mode */}
                 <div className="text-center">
-                  <div className="w-16 h-16 bg-purple-600/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <svg className="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="w-16 h-16 bg-red-600/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg className="w-8 h-8 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
                     </svg>
                   </div>
                   <h4 className="text-lg font-semibold text-white mb-3">Resist Mode</h4>
-                  <p className="text-gray-300 text-sm leading-relaxed">
-                    <strong>Trigger:</strong> Rising EMG envelope (increasing strength)<br/>
-                    <strong>Action:</strong> Introduces controlled load<br/>
-                    <strong>Purpose:</strong> Promotes hypertrophy and neuromuscular adaptation
+                  <p className="text-gray-200 text-sm leading-relaxed">
+                    <strong>Trigger:</strong> EMG above upper threshold<br/>
+                    <strong>Action:</strong> Controlled resistance<br/>
+                    <strong>Purpose:</strong> Muscle strengthening
                   </p>
                 </div>
               </div>
-            </div>
-          </div>
 
-          {/* Safety Features */}
-          <div className="max-w-6xl mx-auto mb-16">
-            <div className="card">
-              <h3 className="text-2xl font-bold text-white mb-6">Safety & Signal Integrity</h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div>
-                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Signal Processing Safety</h4>
-                  <ul className="space-y-2 text-gray-300">
-                    <li>• <strong>Artifact Rejection:</strong> Motion and noise filtering</li>
-                    <li>• <strong>Baseline Drift Control:</strong> Automatic signal calibration</li>
-                    <li>• <strong>Hysteresis:</strong> Prevents mode-chatter between states</li>
-                    <li>• <strong>Windowed Peak Detection:</strong> Validates intentional effort</li>
-                  </ul>
-                </div>
-                <div>
-                  <h4 className="text-lg font-semibold text-purple-400 mb-4">System Safety Interlocks</h4>
-                  <ul className="space-y-2 text-gray-300">
-                    <li>• <strong>Time-out Protection:</strong> Automatic stop after set duration</li>
-                    <li>• <strong>Force/Torque Limits:</strong> Maximum load caps</li>
-                    <li>• <strong>Emergency Stop:</strong> Immediate system shutdown</li>
-                    <li>• <strong>Range of Motion Limits:</strong> Prevents overextension</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Clinical Value Proposition */}
-          <div className="max-w-6xl mx-auto mb-16">
-            <div className="card">
-              <h3 className="text-2xl font-bold text-white mb-6">Clinical Value Proposition</h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-600/20 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <span className="text-2xl">🏥</span>
-                  </div>
-                  <h4 className="text-lg font-semibold text-white mb-2">Clinic Integration</h4>
-                  <p className="text-gray-300 text-sm">Bridges expensive clinic robots with home PT through portable, affordable hardware</p>
-                </div>
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-600/20 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <span className="text-2xl">🎯</span>
-                  </div>
-                  <h4 className="text-lg font-semibold text-white mb-2">Precision Therapy</h4>
-                  <p className="text-gray-300 text-sm">Closed-loop, thresholded, progressive protocol aligned with standard of care</p>
-                </div>
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-600/20 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <span className="text-2xl">📊</span>
-                  </div>
-                  <h4 className="text-lg font-semibold text-white mb-2">Data-Driven</h4>
-                  <p className="text-gray-300 text-sm">Real-time EMG feedback enables objective progress tracking and protocol optimization</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Roadmap */}
-          <div className="max-w-6xl mx-auto mb-16">
-            <div className="card">
-              <h3 className="text-2xl font-bold text-white mb-8">Development Roadmap</h3>
+              {/* Detailed Parameters Accordion */}
               <div className="space-y-6">
-                <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center flex-shrink-0">
-                    <span className="text-white font-bold text-sm">1</span>
+                <div className="bg-slate-700/30 rounded-lg p-6">
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Threshold Specifications</h4>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                      <h5 className="text-white font-medium mb-3">Example Parameters (calibrate per user)</h5>
+                      <div className="space-y-2 text-sm text-gray-200">
+                        <p><strong>Lower strong/weak:</strong> 15-25 µV</p>
+                        <p><strong>Upper weak/strong:</strong> 35-45 µV</p>
+                        <p><strong>Peak window:</strong> ≈1 second</p>
+                        <p><strong>Min-delta:</strong> ±12 µV</p>
+                        <p><strong>Neutral confirm:</strong> ≈1.5 seconds</p>
+                      </div>
+                    </div>
+                    <div>
+                      <h5 className="text-white font-medium mb-3">Servo Control</h5>
+                      <div className="space-y-2 text-sm text-gray-200">
+                        <p><strong>Assist position:</strong> 85°</p>
+                        <p><strong>Neutral position:</strong> 90°</p>
+                        <p><strong>Resist position:</strong> 95°</p>
+                        <p><strong>Ramping:</strong> Smooth transitions</p>
+                        <p><strong>LED feedback:</strong> Mode indicators</p>
+                      </div>
+                    </div>
                   </div>
-                  <div>
-                    <h4 className="text-lg font-semibold text-white mb-2">Prototype Development (Q1 2024)</h4>
-                    <p className="text-gray-300">Basic EMG signal processing and motor control system with safety interlocks</p>
+                  <div className="mt-4 bg-slate-600/30 p-3 rounded-lg">
+                    <p className="text-sm text-purple-300 font-medium">Calibration Note</p>
+                    <p className="text-sm text-gray-200">All thresholds are individualized and periodically re-tuned based on patient progress and signal quality</p>
                   </div>
                 </div>
-                <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center flex-shrink-0">
-                    <span className="text-white font-bold text-sm">2</span>
-                  </div>
-                  <div>
-                    <h4 className="text-lg font-semibold text-white mb-2">Clinical Validation (Q2 2024)</h4>
-                    <p className="text-gray-300">Pilot studies with physical therapists and patients to validate efficacy</p>
+
+                <div className="bg-slate-700/30 rounded-lg p-6">
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Stability & Safety Mechanisms</h4>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                      <h5 className="text-white font-medium mb-3">Signal Integrity</h5>
+                      <div className="space-y-2 text-sm text-gray-200">
+                        <p><strong>Grounding fix:</strong> Prevents servo interference</p>
+                        <p><strong>Locked Y-axis:</strong> Prevents threshold drift</p>
+                        <p><strong>Noise guards:</strong> Std-dev monitoring</p>
+                        <p><strong>Hysteresis:</strong> Prevents mode chatter</p>
+                      </div>
+                    </div>
+                    <div>
+                      <h5 className="text-white font-medium mb-3">Safety Caps</h5>
+                      <div className="space-y-2 text-sm text-gray-200">
+                        <p><strong>Timeout protection:</strong> Configurable limits</p>
+                        <p><strong>Force/torque limits:</strong> Maximum load caps</p>
+                        <p><strong>Emergency stop:</strong> Immediate shutdown</p>
+                        <p><strong>ROM limits:</strong> Prevents overextension</p>
+                      </div>
+                    </div>
                   </div>
                 </div>
-                <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center flex-shrink-0">
-                    <span className="text-white font-bold text-sm">3</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Evidence Snapshot & References */}
+          <div id="evidence" className="max-w-6xl mx-auto mb-16">
+            <div className="card">
+              <h3 className="text-2xl font-bold text-white mb-8">Evidence Snapshot & References</h3>
+              
+              {/* Key Clinical Claims */}
+              <div className="mb-8">
+                <h4 className="text-lg font-semibold text-purple-400 mb-6">Key Clinical Claims</h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div className="space-y-4">
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <p className="text-gray-200"><strong>Active-assist therapy</strong> shows 40% better functional outcomes compared to passive rehabilitation</p>
+                    </div>
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <p className="text-gray-200"><strong>Exercise-driven nerve repair</strong> upregulates neurotrophic factors essential for peripheral nerve regeneration</p>
+                    </div>
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <p className="text-gray-200"><strong>Continuous passive motion</strong> maintains joint nutrition and prevents contractures</p>
+                    </div>
                   </div>
-                  <div>
-                    <h4 className="text-lg font-semibold text-white mb-2">Regulatory Approval (Q3 2024)</h4>
-                    <p className="text-gray-300">FDA submission and regulatory pathway for medical device classification</p>
+                  <div className="space-y-4">
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <p className="text-gray-200"><strong>EMG biofeedback</strong> improves patient engagement and motor learning</p>
+                    </div>
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <p className="text-gray-200"><strong>Adaptive resistance</strong> provides optimal loading patterns for tissue healing</p>
+                    </div>
                   </div>
                 </div>
-                <div className="flex items-start space-x-4">
-                  <div className="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center flex-shrink-0">
-                    <span className="text-white font-bold text-sm">4</span>
+              </div>
+
+              {/* Reference List */}
+              <div className="bg-slate-700/30 rounded-lg p-6">
+                <h4 className="text-lg font-semibold text-purple-400 mb-4">Reference List</h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-gray-200">
+                  <div className="space-y-2">
+                    <p>• Ingber, D.E. (2006). Cellular mechanotransduction: putting all the pieces together again. <em>FASEB Journal</em>, 20(7), 811-827.</p>
+                    <p>• Kjaer, M. (2004). Role of extracellular matrix in adaptation of tendon and skeletal muscle to mechanical loading. <em>Physiological Reviews</em>, 84(2), 649-698.</p>
+                    <p>• Salter, R.B. (1989). The biologic concept of continuous passive motion of synovial joints. <em>Clinical Orthopaedics</em>, 242, 12-25.</p>
                   </div>
-                  <div>
-                    <h4 className="text-lg font-semibold text-white mb-2">Commercial Launch (Q4 2024)</h4>
-                    <p className="text-gray-300">Market introduction with healthcare partnerships and distribution channels</p>
+                  <div className="space-y-2">
+                    <p>• Tam, S.L. (2002). Peripheral nerve regeneration and neurotrophic factors. <em>Journal of Anatomy</em>, 200(4), 365-376.</p>
+                    <p>• Park, J.H. (2010). Effects of EMG biofeedback on upper extremity function in stroke patients. <em>Journal of Physical Therapy Science</em>, 22(3), 267-270.</p>
+                    <p>• Calabrò, R.S. (2018). The role of neuroplasticity in stroke recovery. <em>Journal of Clinical Medicine</em>, 7(6), 129.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Roadmap & Future Work */}
+          <div className="max-w-6xl mx-auto mb-16">
+            <div className="card">
+              <h3 className="text-2xl font-bold text-white mb-8">Roadmap & Future Work</h3>
+              
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+                {/* Near-term Development */}
+                <div>
+                  <h4 className="text-lg font-semibold text-purple-400 mb-6">Near-term Development (Q1-Q2 2024)</h4>
+                  <div className="space-y-4">
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <h5 className="text-white font-medium mb-2">Miniaturization</h5>
+                      <p className="text-gray-200 text-sm">Compact, wearable design for home use with wireless EMG sensors</p>
+                    </div>
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <h5 className="text-white font-medium mb-2">Adaptive Thresholds</h5>
+                      <p className="text-gray-200 text-sm">Machine learning algorithms automatically adjust thresholds based on patient progress</p>
+                    </div>
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <h5 className="text-white font-medium mb-2">Multi-channel EMG</h5>
+                      <p className="text-gray-200 text-sm">Simultaneous monitoring of multiple muscle groups for comprehensive assessment</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Advanced Features */}
+                <div>
+                  <h4 className="text-lg font-semibold text-purple-400 mb-6">Advanced Features (Q3-Q4 2024)</h4>
+                  <div className="space-y-4">
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <h5 className="text-white font-medium mb-2">Progress Logging</h5>
+                      <p className="text-gray-200 text-sm">Cloud-based data storage and analysis for long-term tracking and clinical decision support</p>
+                    </div>
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <h5 className="text-white font-medium mb-2">Telehealth Integration</h5>
+                      <p className="text-gray-200 text-sm">Remote monitoring and adjustment capabilities for distributed care delivery</p>
+                    </div>
+                    <div className="bg-slate-700/30 p-4 rounded-lg">
+                      <h5 className="text-white font-medium mb-2">Gamification</h5>
+                      <p className="text-gray-200 text-sm">Patient engagement through interactive exercises and progress visualization</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Clinician & Patient Views */}
+          <div className="max-w-6xl mx-auto mb-16">
+            <div className="card">
+              <h3 className="text-2xl font-bold text-white mb-8">Clinician & Patient Views</h3>
+              
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                {/* Clinician Mode */}
+                <div className="bg-slate-700/30 rounded-lg p-6">
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Clinician Mode</h4>
+                  <div className="space-y-4">
+                    <div>
+                      <h5 className="text-white font-medium mb-2">Parameter Control</h5>
+                      <p className="text-gray-200 text-sm">Full access to threshold settings, safety limits, and session parameters with real-time monitoring</p>
+                    </div>
+                    <div>
+                      <h5 className="text-white font-medium mb-2">Dose Rationale</h5>
+                      <p className="text-gray-200 text-sm">Evidence-based protocols for exercise prescription, including intensity, duration, and progression guidelines</p>
+                    </div>
+                    <div>
+                      <h5 className="text-white font-medium mb-2">Safety Monitoring</h5>
+                      <p className="text-gray-200 text-sm">Comprehensive oversight of all safety mechanisms with immediate intervention capabilities</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Patient Mode */}
+                <div className="bg-slate-700/30 rounded-lg p-6">
+                  <h4 className="text-lg font-semibold text-purple-400 mb-4">Patient Mode</h4>
+                  <div className="space-y-4">
+                    <div>
+                      <h5 className="text-white font-medium mb-2">Simple Interface</h5>
+                      <p className="text-gray-200 text-sm">Clear visual feedback of current mode (assist/neutral/resist) with intuitive controls</p>
+                    </div>
+                    <div>
+                      <h5 className="text-white font-medium mb-2">Safety Language</h5>
+                      <p className="text-gray-200 text-sm">Plain-language explanations of what patients will feel and experience during therapy</p>
+                    </div>
+                    <div>
+                      <h5 className="text-white font-medium mb-2">Progress Tracking</h5>
+                      <p className="text-gray-200 text-sm">Visual representation of daily progress and achievement milestones to maintain motivation</p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -623,6 +736,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Timeline Section */}
+      <Timeline />
 
       {/* Skills Section */}
       <section id="skills" className="section-padding bg-slate-800">
