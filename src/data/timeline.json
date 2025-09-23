@@ -161,18 +161,19 @@
   },
   {
     "type": "education",
-    "title": "BS/MS BME (Tissues & Biomaterials)",
+    "title": "BS/MS Track - Biomedical Engineering",
     "org": "University of Miami",
     "location": null,
-    "start": "2027-05",
-    "end": null,
-    "displayRange": "Expected: May 2027",
+    "start": "2022-08",
+    "end": "2027-05",
+    "displayRange": "Aug 2022 – May 2027",
     "summary": [
-      "Dual degree program in Biomedical Engineering",
+      "BS/MS track program in Biomedical Engineering",
       "Specialization in Tissues & Biomaterials",
-      "Advanced coursework in biomedical applications"
+      "Advanced coursework in biomedical applications",
+      "Accelerated dual degree pathway"
     ],
-    "tags": ["Biomedical Engineering", "Biomaterials", "Tissues", "Graduate Studies"],
+    "tags": ["Biomedical Engineering", "Biomaterials", "Tissues", "BS/MS Track"],
     "links": []
   },
   {
