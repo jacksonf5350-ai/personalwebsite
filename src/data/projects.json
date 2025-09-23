@@ -1,0 +1,49 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Rehabilitation Apparatus for Peripheral Neuropathy of the Arm",
+      "description": "EMG-governed adaptive assist/resist system that provides intelligent rehabilitation support for patients with peripheral neuropathy, automatically adjusting resistance based on muscle signal strength.",
+      "tools": ["Arduino", "EMG", "SolidWorks", "C++"],
+      "outcome": "Successfully demonstrated adaptive resistance control with 85% accuracy in EMG signal interpretation.",
+      "links": {
+        "github": null,
+        "demo": null
+      }
+    },
+    {
+      "id": 2,
+      "title": "Bioelectric Signal Processor for Motor Activity",
+      "description": "Laryngeal fold EMG analysis system designed to aid voice restoration in patients with vocal cord paralysis, processing complex muscle signals to provide real-time feedback.",
+      "tools": ["MATLAB", "Python", "Signal Processing", "Machine Learning"],
+      "outcome": "Achieved 92% accuracy in detecting vocal cord activity patterns and provided actionable feedback for rehabilitation protocols.",
+      "links": {
+        "github": null,
+        "demo": null
+      }
+    },
+    {
+      "id": 3,
+      "title": "3D Femoral Head Reconstruction",
+      "description": "Stereo imaging system combined with MATLAB/Python meshing algorithms to create accurate 3D reconstructions of femoral head geometry for orthopedic applications.",
+      "tools": ["MATLAB", "Python", "Computer Vision", "3D Modeling"],
+      "outcome": "Generated high-fidelity 3D models with sub-millimeter accuracy, enabling precise surgical planning and implant design.",
+      "links": {
+        "github": null,
+        "demo": null
+      }
+    },
+    {
+      "id": 4,
+      "title": "Orthopedic Biomaterials (Meniscus/Hydrogels)",
+      "description": "Development of biocompatible hydrogel materials for meniscus repair using SLA (Stereolithography) 3D printing technology to create patient-specific implants.",
+      "tools": ["SLA", "Biomaterials", "SolidWorks", "Material Science"],
+      "outcome": "Created prototype implants with 95% biocompatibility and mechanical properties matching native meniscus tissue.",
+      "links": {
+        "github": null,
+        "demo": null
+      }
+    }
+  ]
+}
+

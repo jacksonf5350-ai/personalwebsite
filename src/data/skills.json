@@ -1,0 +1,40 @@
+{
+  "technical": {
+    "programming": ["MATLAB", "Python", "C++", "JavaScript"],
+    "hardware": ["Arduino", "EMG Systems", "Signal Processing", "Robotics"],
+    "design": ["SolidWorks", "SLA 3D Printing", "CAD/CAM", "Prototyping"]
+  },
+  "certifications": [
+    {
+      "category": "Laboratory Safety",
+      "items": ["BSL-2 (Biosafety Level 2) Certified"]
+    },
+    {
+      "category": "Fitness & Health",
+      "items": ["Certified Personal Trainer (CPT)", "Sports Conditioning Coach", "Nutritionist Certification"]
+    },
+    {
+      "category": "Emergency Response",
+      "items": ["CPR/AED Certified", "First Aid Certified"]
+    }
+  ],
+  "softSkills": [
+    {
+      "skill": "Leadership",
+      "description": "Team management, project coordination, and mentorship experience from maritime operations and STEM instruction roles."
+    },
+    {
+      "skill": "Problem Solving",
+      "description": "Analytical thinking, creative solutions, and systematic approach to complex engineering challenges."
+    },
+    {
+      "skill": "Communication",
+      "description": "Technical writing, presentation skills, and ability to explain complex concepts to diverse audiences."
+    },
+    {
+      "skill": "Adaptability",
+      "description": "Quick learning, flexibility in changing environments, and resilience in high-pressure situations."
+    }
+  ]
+}
+
