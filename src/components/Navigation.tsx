@@ -116,7 +116,7 @@ const Navigation = () => {
             aria-orientation="vertical"
           >
             <div className="flex flex-col space-y-2">
-              {navItems.map((item, index) => (
+              {navItems.map((item) => (
                 <Link
                   key={item.name}
                   href={item.href}

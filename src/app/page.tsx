@@ -9,7 +9,6 @@ import { useScrollAnimation } from '@/hooks/useScrollAnimation'
 export default function Home() {
   const [aboutRef, isAboutVisible] = useScrollAnimation(0.2)
   const [projectsRef, isProjectsVisible] = useScrollAnimation(0.2)
-  const [synaptixRef, isSynaptixVisible] = useScrollAnimation(0.2)
 
   return (
     <main className="min-h-screen">
@@ -42,7 +41,7 @@ export default function Home() {
                 Today, I focus on Arduino-human interfacing and developing innovative solutions that close the loop between neural intent and mechanical output. My work bridges the gap between clinic-grade rehabilitation intelligence and portable, affordable hardware—making advanced recovery accessible to everyone.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
-                As a Biomedical Engineering student at the University of Miami, I'm driven by the belief that technology should enhance human potential, not replace it. Through Synaptix and my various projects, I'm engineering the future of rehabilitation—one signal at a time.
+                As a Biomedical Engineering student at the University of Miami, I&apos;m driven by the belief that technology should enhance human potential, not replace it. Through Synaptix and my various projects, I&apos;m engineering the future of rehabilitation—one signal at a time.
               </p>
             </div>
           </div>
@@ -181,7 +180,7 @@ export default function Home() {
         id="projects" 
         ref={projectsRef}
         className="section-padding bg-slate-800"
-        aria-label="Jackson's projects"
+        aria-label="Jackson&apos;s projects"
       >
         <div className="container-custom">
           <SectionHeader 
@@ -332,7 +331,7 @@ export default function Home() {
                   <h4 className="text-lg font-semibold text-purple-400 mb-4">The Opportunity</h4>
                   <p className="text-gray-300 leading-relaxed mb-4">
                     Surface EMG technology provides a direct window into neural intent. By processing these signals intelligently, 
-                    we can create adaptive rehabilitation systems that respond to the patient's actual capabilities.
+                    we can create adaptive rehabilitation systems that respond to the patient&apos;s actual capabilities.
                   </p>
                   <ul className="text-gray-300 space-y-2">
                     <li>• Real-time muscle signal monitoring</li>
@@ -609,8 +608,8 @@ export default function Home() {
             <div className="card">
               <h3 className="text-2xl font-bold text-white mb-4">Ready to Transform Rehabilitation?</h3>
               <p className="text-lg text-gray-300 mb-8">
-                Join us in engineering the future of rehabilitation. Whether you're a healthcare professional, 
-                researcher, or investor, there's a place for you in the Synaptix mission.
+                Join us in engineering the future of rehabilitation. Whether you&apos;re a healthcare professional, 
+                researcher, or investor, there&apos;s a place for you in the Synaptix mission.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="#contact" className="btn-primary">
@@ -722,7 +721,7 @@ export default function Home() {
         <div className="container-custom">
           <SectionHeader 
             title="Contact" 
-            subtitle="Let's connect and discuss opportunities"
+            subtitle="Let&apos;s connect and discuss opportunities"
           />
           <div className="max-w-2xl mx-auto">
             <div className="card">

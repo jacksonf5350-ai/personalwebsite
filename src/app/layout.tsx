@@ -5,6 +5,7 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://jacksonfrancis.dev'),
   title: 'Jackson E. Francis | Engineering the Future of Rehabilitation',
   description: 'Biomedical engineer specializing in EMG-driven rehabilitation technology and neural-motor interface systems. Founder of Synaptix - innovative rehabilitation solutions.',
   keywords: 'biomedical engineering, rehabilitation, EMG, neural interface, Synaptix, Jackson Francis, physical therapy, adaptive resistance, signal processing, Arduino, MATLAB, Python',
