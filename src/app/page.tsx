@@ -76,7 +76,7 @@ export default function Home() {
                 <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                   <div>
                     <h4 className="text-xl font-semibold text-white">University of Miami</h4>
-                    <p className="text-purple-400">Bachelor of Science in Biomedical Engineering</p>
+                    <p className="text-purple-400">Bachelor of Science and Master of Science in Biomedical Engineering</p>
                   </div>
                   <p className="text-gray-400">2022 - Present</p>
                 </div>
